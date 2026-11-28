@@ -1215,10 +1215,10 @@ async function importV19(){
 
 /* ===================== 초기화 ===================== */
 function ensureSeed(){
-  var has=false;Object.keys(S.sites).forEach(function(k){if(S.sites[k].name==='대명자이그랜드시티')has=true;});
+  var has=false;Object.keys(S.sites).forEach(function(k){var nm=S.sites[k].name;if(nm==='예시현장'||nm==='대명자이그랜드시티')has=true;});
   if(has)return;
   var id=uuid();
-  S.sites[id]={id:id,name:'대명자이그랜드시티',date:'',pages:0,
+  S.sites[id]={id:id,name:'예시현장',date:'',pages:0,
     qt:SEED.map(function(a){return {sp:a[0],H:a[1],W:a[2],B:a[3],R:a[4],qty:a[5]};}),
     recs:[],updated:nowIso(),dirty:true};
   if(!S.cur)S.cur=id;}
