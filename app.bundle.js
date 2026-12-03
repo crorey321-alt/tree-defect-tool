@@ -1215,7 +1215,7 @@ async function importV19(){
 
 /* ===================== 초기화 ===================== */
 function ensureSeed(){
-  var has=false;Object.keys(S.sites).forEach(function(k){var nm=S.sites[k].name;if(nm==='예시현장'||nm==='대명자이그랜드시티')has=true;});
+  var has=false;Object.keys(S.sites).forEach(function(k){var nm=S.sites[k].name;if(nm==='예시현장')has=true;});
   if(has)return;
   var id=uuid();
   S.sites[id]={id:id,name:'예시현장',date:'',pages:0,
